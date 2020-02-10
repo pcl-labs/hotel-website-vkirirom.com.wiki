@@ -6,4 +6,5 @@
 6. Click "Show Advanced" button and enter the environment variables inside the `.env.example` file, one by one. (Set VUE_APP_DEV_MODE=0 and customize others)
 7. Click deploy. deploy URL will be ready in ~3 min.
 
-_Note: Changing environment variables needs redeploy._
+_Note 1: Changing environment variables needs redeploy._
+_Note 2: Every pull request has a **Deploy preview**, so you usually don't need to create your own deployment._
